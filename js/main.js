@@ -11,7 +11,7 @@ const CONFIG = {
   // Mensaje por defecto si un botón no trae uno propio
   mensaje: "Hola, quiero información",
   // Página de Facebook (pega la dirección completa; vacío = el enlace lleva a Contacto)
-  facebook: "",
+  facebook: "https://www.facebook.com/profile.php?id=61585059194006",
 };
 
 document.querySelectorAll("[data-facebook]").forEach((a) => {
